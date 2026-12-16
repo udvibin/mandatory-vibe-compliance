@@ -7,5 +7,6 @@
   "https://music.apple.com/in/album/ecstacy-slowed/1696956481?i=1696956489&ls": "no confident Spotify match for 'ecstacy (slowed)' by 'SUICIDAL-IDOL'",
   "https://music.apple.com/in/album/for-my-ladies-feat-rocco-palladino-charlie-stacey/1487538302?i=1487538372&ls": "no confident Spotify match for 'For My Ladies (feat. Rocco Palladino & Charlie Stacey)' by 'Yussef Dayes'",
   "https://music.apple.com/in/album/good-credit/1804427542?i=1804427569&ls": "no confident Spotify match for 'GOOD CREDIT' by 'Playboi Carti & Kendrick Lamar'",
-  "https://music.apple.com/in/album/tour-life/1892242775?i=1892242777&ls": "no confident Spotify match for 'tour life' by 'Lex Amarni'"
+  "https://music.apple.com/in/album/tour-life/1892242775?i=1892242777&ls": "no confident Spotify match for 'tour life' by 'Lex Amarni'",
+  "https://music.apple.com/in/album/prague/1818817424?i=1818817439&ls": "failed to fetch page: HTTPError('404 Client Error: Not Found for url: https://music.apple.com/in/album/prague/1818817424?i=1818817439&ls')"
 }
